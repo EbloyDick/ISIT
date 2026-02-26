@@ -1,0 +1,2 @@
+YANDEX_API_KEY = "dict.1.1.20260226T180934Z.eb3de8d5e6841307.4b8ba0b59fb1e4f5dcdf739c64b36928f277cc4f"
+HISTORY_FILE = "data/history.json"
